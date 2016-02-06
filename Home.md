@@ -5,11 +5,11 @@ Provides an overview on the USB C-thru.
 
 [**Definitions**](https://github.com/GoARKS/USB-C-thru/wiki/Definitions)
 
-A list of relevant keywords and definitions.
+This section provides a list of relevant keywords and definitions.
 
 [**Internals**](https://github.com/GoARKS/USB-C-thru/wiki/Internals)
 
-The internals section describes the architecture of the USB C-thru.
+This section describes the architecture of the USB C-thru.
 
 [**Option for Headers**](https://github.com/GoARKS/USB-C-thru/wiki/Option-for-Headers)
 
@@ -25,7 +25,7 @@ This section provides details on the usage of the USB C-thru.
 
 [**Testing Overview**](https://github.com/GoARKS/USB-C-thru/wiki/Testing-Overview)
 
-This section provides details on how to test using USB C-thru.
+This section provides details on testing using USB C-thru.
 
 [**About USB Type-C/PD**](https://github.com/GoARKS/USB-C-thru/wiki/About-USB-Type-C-PD)
 
