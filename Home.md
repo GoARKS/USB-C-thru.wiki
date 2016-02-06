@@ -19,10 +19,6 @@ This section provides details on the headers that can be added to the USB C-thru
 
 This sections describes the setup and the initial steps to get started with USB C-thru.
 
-[**Using the USB C-thru**](https://github.com/GoARKS/USB-C-thru/wiki/Using-the-USB-C-thru)
-
-This section provides details on the usage of the USB C-thru.
-
 [**Testing Overview**](https://github.com/GoARKS/USB-C-thru/wiki/Testing-Overview)
 
 This section provides details on testing using USB C-thru.
