@@ -1,4 +1,4 @@
-The USB C-Thru is a designed to sit in between a DFP and a UFP setup with optional cable that comes in between. Thus unlike regular USB Type-C device a USB C-Thru contains a USB Type-C receptacle and a USB Type-C Plug.
+The USB C-thru is designed to sit in between a DFP and a UFP setup with an optional cable that comes in between. Thus unlike regular USB Type-C device a USB C-Thru contains a USB Type-C receptacle and a USB Type-C Plug.
 
 Internally the USB Type-C Plug and the USB Type-C Receptacle are wired as one to one pin mapping enabling transparent and non intrusive functionality. 
 
