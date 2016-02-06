@@ -23,6 +23,10 @@ This sections describes the setup and the initial steps to get started with USB 
 
 This section provides details on testing using USB C-thru.
 
+[**References**](https://github.com/GoARKS/USB-C-thru/wiki/References)
+
+This sections provides the design specifications and the schematic.
+
 [**About USB Type-C/PD**](https://github.com/GoARKS/USB-C-thru/wiki/About-USB-Type-C-PD)
 
 This section provides a write up on USB Type-C/PD.
