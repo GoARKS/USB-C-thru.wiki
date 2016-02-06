@@ -47,7 +47,7 @@ The board includes a through hole test points for SBU. Headers can be added to t
 
 **VBus/11**
 
-
+![pic12](https://cloud.githubusercontent.com/assets/17096188/12869611/a13d2b4c-cd4a-11e5-9cc3-c4c5cc309c96.png)
 
 The board includes a Voltage divider. The included Voltage divider divides the voltage by 11. The user can modify the resistances as per the VBus range requirement.  With USB-PD a VBus can carry upto 20V/5A. A Voltage divider is needed to enable micro controllers automatically measure VBus or to power using VBus we provided a volatage divider.
 
