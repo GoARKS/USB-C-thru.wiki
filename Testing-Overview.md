@@ -41,3 +41,8 @@ The board includes a through hole test points for SBU. Headers can be added to t
 
 The board includes a Voltage divider. The included Voltage divider divides the voltage by 11. The user can modify the resistances as per the VBus range requirement.  With USB-PD a VBus can carry upto 20V/5A. A Voltage divider is needed to enable micro controllers automatically measure VBus or to power using VBus we provided a volatage divider.
 
+[**DRP to UFP Testing**](http://www.goarks.com/blogs/c-thru-and-explore-usb-type-c-using-a-breadboard)
+
+**DRP to DFP Testing** 
+
+
