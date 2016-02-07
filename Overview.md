@@ -6,4 +6,4 @@ The GoARKS USB C thru is one such tool that will aid in testing and development 
 
 This wiki provides the information and instructions needed to set up and use the GoARKS USB C-thru. 
 
-[**Why USB C-thru?**](http://www.goarks.com/blog)
+[**Why USB C-thru?**](http://www.goarks.com/blogs/C-thru-USB-Type-C-Implementations)
