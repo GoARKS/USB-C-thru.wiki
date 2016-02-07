@@ -53,6 +53,6 @@ The board includes a Voltage divider. The included Voltage divider divides the v
 
 [**DRP to UFP Testing**](http://www.goarks.com/blogs/c-thru-and-explore-usb-type-c-using-a-breadboard)
 
-**DRP to DFP Testing** 
+[**DRP to DFP Testing**](http://www.goarks.com/blogs/exploring-a-drp-to-dfp-connection)
 
 
